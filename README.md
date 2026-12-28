@@ -1,6 +1,6 @@
 # Xuhang Chen
 
-[Homepage](https://zhuikicn.github.io/) · [abcdhome@foxmail.com](mailto:abcdhome@foxmail.com) · [GitHub](https://github.com/Zhuikicn)
+[Homepage](https://zhuikicn.github.io/) · [GitHub](https://github.com/Zhuikicn)
 
 Hi, I'm **Xuhang Chen**, a third year student at the [School of Computer Science and Engineering](https://cse.sysu.edu.cn/), [Sun Yat-sen University](https://www.sysu.edu.cn/sysuen/) (`2024 - 2028`).
 
@@ -23,3 +23,7 @@ My current research focuses on **Robot Learning** and **Embodied AI**, particula
   Jian-Jian Jiang\*, YiHan Yang\*, Lan Wei\*, Yuming Luo, Xiao-Ming Wu, **Xuhang Chen**, Bin Fan, Dandan Zhang, Wei-Shi Zheng.
 
 <sub>*: equal contribution.</sub>
+
+## 📫 Contact Me
+
+Email: [abcdhome@foxmail.com](mailto:abcdhome@foxmail.com)
